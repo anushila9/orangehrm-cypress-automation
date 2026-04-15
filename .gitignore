@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Cypress generated files
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress/results/
+
+# Logs and temporary files
+*.log
+.DS_Store
+.env
